@@ -1,5 +1,5 @@
 ```text
-nycthyra — indonesia
+nycthyra
 
 security. automation. things that run while i sleep.
 
