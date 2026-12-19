@@ -1,14 +1,9 @@
-### Nycthyra
+```text
+nycthyra — indonesia
 
-Web3 security, automation, creative coding.
+security. automation. things that run while i sleep.
 
-I build things that run themselves — on-chain monitors, security tooling,
-small web apps with no backend and no fuss.
+solidity · typescript · python · rust
 
-**Focus** — Solidity auditing and invariant fuzzing, bug bounties,
-wallet monitors and mint scanners, browser games in TypeScript.
-
-**Toolbox** — TypeScript · JavaScript · Python · Solidity · Rust ·
-Foundry · Three.js · Node.js
-
-Open to bounties and contract work.
+open to bounties.
+```
