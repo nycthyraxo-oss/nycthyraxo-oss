@@ -1,6 +1,6 @@
 ### Nycthyra
 
-Web3 security, automation, creative coding. Indonesia.
+Web3 security, automation, creative coding.
 
 I build things that run themselves — on-chain monitors, security tooling,
 small web apps with no backend and no fuss.
